@@ -1,0 +1,14 @@
+{
+  "name": "DIALTLC",
+  "description": "Major Chat: a DDial-style chat room with 65,535 channels, handles in color and key-by-key private chat",
+  "version": "2.0.3",
+  "tag": "DIALTLC-v2.0.3",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialtlc-releases/releases/download/DIALTLC-v2.0.3/DIALTLC-v2.0.3-Setup.exe",
+  "setup_size": 356297,
+  "zip": "https://github.com/Dialsoft/dialtlc-releases/releases/download/DIALTLC-v2.0.3/DIALTLC-v2.0.3.zip",
+  "zip_size": 87574,
+  "release": "https://github.com/Dialsoft/dialtlc-releases/releases/tag/DIALTLC-v2.0.3",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialtlc-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialtlc-releases/main/INSTALL.TXT"
+}
