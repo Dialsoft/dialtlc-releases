@@ -1,0 +1,64 @@
+DIALTLC  Major Chat for The Major BBS v10               Install Guide  v2.0.3
+==============================================================================
+Original Major_Chat (1995) by DCP, Inc.
+v10 version by Marc (Dialsoft) and Claude (Anthropic AI).
+
+A chat in the style of the DDial systems: 65535 channels, handles in color,
+private messages, private chats key by key, moderated channels, pages, and
+"lineout" for callers nobody answers.  No activation code, no trial period.
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).  Nothing else.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALTLC-v2.0.3-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.
+4. Start the BBS.
+Setup adds one entry to Windows Settings > Apps, to uninstall it there.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALTLC-v2.0.3.zip into C:\BBSV10, keeping folders.
+   If a DIALTLC.MSG of an earlier Major Chat is there, move it away first:
+   its settings do not fit this version.
+3. Start the BBS.
+
+ADD IT TO THE MENU TREE (required)
+Add a module page for "DIALTLC Major Chat".  The BBS only loads the module
+while a menu page uses it.  If it is missing from the offline Menu Tree
+editor's pick list, add the page with Menu Magician while the BBS is running.
+
+CHECK IT LOADED
+Restart the BBS and look in the audit trail for:
+    DIALTLC LOADED               every start, with the version
+    DIALTLC OLD DIALTLC.MSG      the DIALTLC.MSG in C:\BBSV10 is not the one
+                                 of this release: install it again.  The
+                                 module stays off rather than risk the BBS.
+
+COMING FROM AN EARLIER 32-BIT MAJOR CHAT
+- If C:\BBSV10 has a DIALTLC.DAT of the 32-bit Major Chat of January 2026,
+  the members' handles, quotes and choices are taken over at the first start.
+  That file is only read, never changed.
+- The settings are new.  Setup keeps your old DIALTLC.MSG as
+  DIALTLC\BACKUP\DIALTLC1.MSG.
+- Data files of the 1995 version (DIALDB.DAT) are not read.
+
+SETTINGS
+- In the chat, a caller with the SYSOP key types /SET 1 for keys, limits and
+  other settings, and /SET 2 for the names and keys of the 15 channels.
+  Changes work at once and are kept in DIALTLC\DIALTLC.SET.
+- The same settings are in CNF, in DIALTLC.MSG.  What was saved in the chat
+  wins, unless USEFSD is set to NO.
+
+FILES
+    DIALTLC.DLL, .MDF, .MSG      in the BBS folder
+    DIALTLC\DIALTLC.DAT          members: handle, quote, account number
+    DIALTLC\DIALTLC.SET          settings saved with /SET
+    DIALTLC\DIALTLC.RLN          release notes
+
+UNINSTALL
+Shut the BBS down, remove the menu page, then uninstall "Major Chat" in
+Windows Settings > Apps.  It asks whether to delete the members and settings.
